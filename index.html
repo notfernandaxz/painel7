@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Painel do 7 by:Lawzz</title>
+<style>
+    body {
+        background: black;
+        color: #6633FF;
+        font-family: monospace;
+        text-align: center;
+    }
+    .box {
+        border: 1px solid #6633FF;
+        padding: 20px;
+        margin: 20px;
+        display: inline-block;
+    }
+    button {
+        background: black;
+        color: #F5F5F5;
+        border: 1px solid #;
+        padding: 10px;
+        cursor: pointer;
+    }
+    input {
+        background: black;
+        color: #F5F5F5;
+        border: 1px solid #00;
+        padding: 5px;
+    }
+</style>
+</head>
+<body>
+
+<h1>PAINEL do 7 by:Lawzz_</h1>
+
+<div class="box">
+    <h2>Gerador de CC</h2>
+    <button onclick="gerarSenha()">Gerar</button>
+    <p id="senha"></p>
+</div>
+
+<div class="box">
+    <h2>Calculadora</h2>
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+    <button onclick="somar()">Somar</button>
+    <p id="resultado"></p>
+</div>
+
+<div class="box">
+    <h2>Hackear sistema</h2>
+    <button onclick="simular()">Hackear</button>
+    <p id="terminal"></p>
+</div>
+
+<script>
+function gerarSenha() {
+    let chars = "012345678956373";
+    let senha = "";
+    for (let i = 0; i < 10; i++) {
+        senha += chars.charAt(Math.floor(Math.random() * chars.length));
+    }
+    document.getElementById("senha").innerText = senha;
+}
+
+function somar() {
+    let n1 = Number(document.getElementById("n1").value);
+    let n2 = Number(document.getElementById("n2").value);
+    document.getElementById("resultado").innerText = n1 + n2;
+}
+
+function simular() {
+    document.getElementById("terminal").innerText = "Acessando sistema...\nConectado com sucesso!";
+}
+</script>
+
+</body>
+</html>
